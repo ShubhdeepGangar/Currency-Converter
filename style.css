@@ -1,0 +1,75 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+    background-color: rgb(226, 226, 226);
+}
+main{
+    width: 400px;
+    padding: 50px;
+    margin:50px auto;
+    text-align: center;
+    background-color: white;
+    box-shadow: 3px 3px 10px gray;
+    border-radius: 5px;
+}
+h1{
+    color: brown;
+}
+.flex{
+    display: flex;
+}
+#resultContainer{
+    align-items: center;
+    justify-content: center;
+    margin: 10px;
+}
+#fromContainer, #toContainer, #input{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin: 10px 0;
+}
+#to, #from {
+    width: 180px;
+    height: 30px;
+    border: none;
+}
+#amount{
+    width: 225px;
+    height: 30px;
+    padding:0 10px;
+    border: none;
+    box-shadow: 3px 3px 10px gray;
+}
+#convert{
+    margin: 45px 0 0 0 ;
+    padding: 10px;
+    background-color: rgb(255, 190, 190);
+    border-radius: 3px;
+    border: none;
+    color: brown;
+    font-weight: 700;
+}
+.selecter{
+    /* outline: 1px solid black; */
+    box-shadow: 3px 3px 10px gray;
+}
+.rate{
+    height: 20px;
+    /* margin: 20px 0 0 0 ; */
+}
+#result{
+    font-weight: 500;
+    font-size: 18px;
+    margin: 15px 0 ;
+}
+#rateContent{
+    font-size: 14px;
+    /* color: rgb(70, 70, 70); */
+}
+#input{
+    margin-top: 40px;
+}
